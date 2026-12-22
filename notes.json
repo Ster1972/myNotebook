@@ -30,7 +30,7 @@
   {
     "title": "Delete garbage files from Windows",
     "category": "Windows help",
-    "link": "https://www.youtube.com/watch?v=U4132uo1oXc&t=9s",
+    "link": " https://www.youtube.com/watch?v=U4132uo1oXc&t=9s",
     "comment": "Improve your Windows performance, fix Windows issues, and reclaim hard-drive space back when you follow these steps.",
     "id": "63d22648-ba1d-4ede-9b56-1da28acfb145"
   },
@@ -50,8 +50,8 @@
   },
   {
     "title": "LockHunter",
-    "category": "Windows Utility",
-    "link": "https://lockhunter.com/index.htm",
+    "category": "Window Utility",
+    "link": " https://lockhunter.com/index.htm",
     "comment": "It is a free tool to delete files blocked by something you do not know. LockHunter is useful for fighting against malware, and other programs that are blocking files without a reason. Unlike other similar tools it deletes files into the recycle bin so you may restore them if deleted by mistake",
     "id": "9b2e5417-3a86-435d-9b11-188a5336a7e8"
   },
@@ -65,14 +65,14 @@
   {
     "title": "Node.js Passport Login System Tutorial",
     "category": "YouTube",
-    "link": "https://www.youtube.com/watch?v=-RCnNyD0L-s",
+    "link": " https://www.youtube.com/watch?v=-RCnNyD0L-s",
     "comment": "Video on user authentication and login.",
     "id": "10f5ba13-7118-4130-87ab-ad5d86fb103e"
   },
   {
     "title": "Norton Bootable Recovery Tool",
     "category": "Recovery Tool",
-    "link": "https://support.norton.com/sp/static/external/tools/nbrt.html",
+    "link": " https://support.norton.com/sp/static/external/tools/nbrt.html",
     "comment": "Allows you to create an USB/DVD bootable antivirus checker. This tool is designed to help you when your computer is in dire state due to infection or other issues.",
     "id": "c09b608f-5dc5-48d9-ad0e-18ec10c10363"
   },
@@ -99,8 +99,8 @@
   },
   {
     "id": "458385b8-a9b6-4130-a6eb-a5edb42d9595",
-    "title": "Windows Key + D",
-    "category": "Windows Keyboard shortcut",
+    "title": "Windows Key + D ",
+    "category": " Windows Keyboard shortcut",
     "link": "",
     "comment": "This shortcut gets the user to the desktop without having to adjust any of the open windows"
   },
@@ -113,7 +113,7 @@
   },
   {
     "id": "eaaf8e15-543e-416e-b349-c2de5a9d78ab",
-    "title": "Ctrl + Windows Key + Q",
+    "title": "Ctrl + Windows Key + Q ",
     "category": "Windows Keyboard shortcut",
     "link": "",
     "comment": "Windows Quick Assist -  Allows a user to view or control a remote Windows computer over the network or Internet."
@@ -276,7 +276,7 @@
     "title": "XDA Developers",
     "category": "Tech News",
     "link": "https://www.xda-developers.com",
-    "comment": "XDA Developers is a tech site that covers a wide range of topics related to computing.",
+    "comment": "XDA Developers is a tech site that covers a wide range of topics related to computing. ",
     "id": "4c5eb497-9f83-4577-9482-a4b6f56333a6"
   },
   {
@@ -336,7 +336,7 @@
     "id": "c0e278d4-4738-4cef-9b5a-d38c1c49f039"
   },
   {
-    "title": "Ctrl + S",
+    "title": "Ctrl + S ",
     "category": "Windows Keyboard shortcut",
     "link": "",
     "comment": "Save the current document or file",
@@ -726,5 +726,12 @@
     "link": "https://betanews.com",
     "comment": "Betanews is a technology news and analysis website. It covers a wide range of tech topics such as  Windows, PC hardware, security and privacy, software updates, cloud services, enterprise tech, consumer tech and gadgets.",
     "id": "3ae5bf21-2857-4305-b219-914c6e5dbcb8"
+  },
+  {
+    "title": "Government of Canada Emergency Preparedness",
+    "category": "Emergencies",
+    "link": "https://www.canada.ca/en/services/policing/emergencies/preparedness.html",
+    "comment": "Info on national emergency preparedness.",
+    "id": "f90156b5-1cd3-4c1a-bf9b-ed7febd3fa15"
   }
 ]
